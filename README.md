@@ -16,11 +16,11 @@ Sends homebrew to a Nintendo 3DS over the network, a Rust version of [3dslink](h
 
 ## Install
 
-You need [rustup](https://rustup.rs), which reads `rust-toolchain.toml`.
+You need [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the toolchain that the project names.
 
 ```sh
-# puts 3dslink into target/release
-cargo build --release
+# 3dslink, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/3dslink-oxide link3ds
 ```
 
 ## Quick start
