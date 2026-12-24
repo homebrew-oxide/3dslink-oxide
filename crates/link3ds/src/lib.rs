@@ -2,6 +2,7 @@
 //! The protocol that sends homebrew to a Nintendo 3DS.
 #![forbid(unsafe_code)]
 
+pub mod discovery;
 pub mod transfer;
 
 /// UDP port of the search for a console, TCP port of the upload and of the output server.
