@@ -1,0 +1,7 @@
+3dslink-oxide is a Rust rewrite of 3dslink.
+
+Upstream: https://github.com/devkitPro/3dslink
+Based on commit: c2df7362a156282bc2fb55370740ad670ca5a8a5
+
+This is an altered version and not the original software. The upstream
+license applies and is kept in LICENSE.
